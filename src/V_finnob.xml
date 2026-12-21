@@ -11911,16 +11911,6 @@ For the full license text, see the link above.</lic>
    </e>
    <e>
       <lg>
-         <l pos="V">sietää</l>
-      </lg>
-      <mg>
-         <tg xml:lang="nob">
-            <t pos="V">tåle</t>
-         </tg>
-      </mg>
-   </e>
-   <e>
-      <lg>
          <l pos="V">siirtää</l>
       </lg>
       <mg>
@@ -20421,6 +20411,452 @@ For the full license text, see the link above.</lic>
       <mg>
          <tg xml:lang="nob">
             <t pos="V">bli venn med</t>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">marjastaa</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">plukke bær</t><!-- oc -->
+            <xg>
+               <x>Kesäisin käymme metsässä marjastamassa.</x>
+               <xt>Om sommeren går vi i skogen for å plukke bær.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">sienestää</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">plukke sopp</t><!-- oc -->
+            <xg>
+               <x>Syksyisin he sienestävät lähimetsässä.</x>
+               <xt>Om høsten plukker de sopp i skogen i nærheten.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">liplattaa</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">skvulpe</t><!-- oc -->
+            <xg>
+               <x>Vesi liplattaa veneen kylkeä vasten.</x>
+               <xt>Vannet skvulper mot båtsiden.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">itkettää</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om noe som framkaller gråt</re>
+            <t pos="V">få noen til å gråte</t><!-- oc -->
+            <xg>
+               <x>Surullinen elokuva itkettää minua.</x>
+               <xt>Den triste filmen får meg til å gråte.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om trang til å gråte</re>
+            <t pos="V">føle trang til å gråte</t><!-- oc -->
+            <xg>
+               <x>Minua itkettää.</x>
+               <xt>Jeg føler trang til å gråte.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">huolettaa</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">bekymre</t><!-- oc -->
+            <xg>
+               <x>Tulevaisuus huolettaa monia.</x>
+               <xt>Fremtiden bekymrer mange.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">yskittää</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om noe som framkaller hoste</re>
+            <t pos="V">få noen til å hoste</t><!-- oc -->
+            <xg>
+               <x>Savu yskittää minua.</x>
+               <xt>Røyken får meg til å hoste.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om trang til å hoste</re>
+            <t pos="V">føle trang til å hoste</t><!-- oc -->
+            <xg>
+               <x>Minua yskittää jatkuvasti.</x>
+               <xt>Jeg føler trang til å hoste hele tiden.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">unelmoida</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">drømme</t><!-- oc -->
+            <xg>
+               <x>Hän unelmoi omasta talosta.</x>
+               <xt>Hun drømmer om sitt eget hus.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">märkiä</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om pussdannelse i sår</re>
+            <t pos="V">danne puss</t><!-- oc -->
+            <xg>
+               <x>Haava märkii vielä.</x>
+               <xt>Såret danner fortsatt puss.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">hutkia</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">slå</t><!-- oc -->
+            <t pos="V">denge</t><!-- oc -->
+            <xg>
+               <x>Mies hutki vastustajaansa nyrkeillään.</x>
+               <xt>Mannen dengte løs på motstanderen med nevene.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">vetelehtiä</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om å være uvirksom</re>
+            <t pos="V">drive dank</t><!-- oc -->
+            <xg>
+               <x>Nuoret vetelehtivät asemalla koko illan.</x>
+               <xt>Ungdommene drev dank på stasjonen hele kvelden.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om å bruke unødig lang tid</re>
+            <t pos="V">somle</t><!-- oc -->
+            <xg>
+               <x>Älä vetelehdi, muuten myöhästymme.</x>
+               <xt>Ikke somle, ellers kommer vi for sent.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">madella</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">krype</t><!-- oc -->
+            <xg>
+               <x>Etana matelee hitaasti polulla.</x>
+               <xt>Sneglen kryper sakte på stien.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">kiemurrella</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om en vei eller elv</re>
+            <t pos="V">sno seg</t><!-- oc -->
+            <xg>
+               <x>Tie kiemurtelee vuorten välissä.</x>
+               <xt>Veien snor seg mellom fjellene.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om kroppslig bevegelse</re>
+            <t pos="V">vri seg</t><!-- oc -->
+            <xg>
+               <x>Mato kiemurteli koukussa.</x>
+               <xt>Marken vred seg på kroken.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lenkkeillä</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">jogge</t><!-- oc -->
+            <xg>
+               <x>Hän lenkkeilee viisi kilometriä joka aamu.</x>
+               <xt>Hun jogger fem kilometer hver morgen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">kiipeillä</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">klatre</t><!-- oc -->
+            <xg>
+               <x>Lapset kiipeilevät puissa.</x>
+               <xt>Barna klatrer i trærne.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">laukkoa</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">galoppere</t><!-- oc -->
+            <xg>
+               <x>Hevonen laukkoo laitumella.</x>
+               <xt>Hesten galopperer på beitet.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">vastoa</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">slå med bjørkeris i badstua</t><!-- oc -->
+            <xg>
+               <x>Isoisä vastoo saunassa.</x>
+               <xt>Bestefar slår seg med bjørkeris i badstua.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">harjata</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om hår, pels og lignende</re>
+            <t pos="V">børste</t><!-- oc -->
+            <xg>
+               <x>Hän harjaa koiran turkin joka päivä.</x>
+               <xt>Hun børster hundens pels hver dag.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om gulv og lignende</re>
+            <t pos="V">koste</t><!-- oc -->
+            <xg>
+               <x>Työntekijä harjasi roskat lattialta.</x>
+               <xt>Arbeideren kostet rusket bort fra gulvet.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">tiskata</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">vaske opp</t><!-- oc -->
+            <xg>
+               <x>Tiskaan astiat illallisen jälkeen.</x>
+               <xt>Jeg vasker opp etter middagen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">halata</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">klemme</t><!-- oc -->
+            <t pos="V">omfavne</t><!-- oc -->
+            <xg>
+               <x>Ystävykset halasivat toisiaan pitkään.</x>
+               <xt>Vennene klemte hverandre lenge.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lotrata</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om søling med væske</re>
+            <t pos="V">søle</t><!-- oc -->
+            <xg>
+               <x>Älä lotraa vedellä, lattia kastuu.</x>
+               <xt>Ikke søl med vann, gulvet blir vått.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om lek med vann</re>
+            <t pos="V">plaske</t><!-- oc -->
+            <xg>
+               <x>Lapset lotrasivat vedellä kylpyhuoneessa.</x>
+               <xt>Barna plasket med vann på badet.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">päntätä</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">pugge</t><!-- oc -->
+            <xg>
+               <x>Hän pänttäsi sanoja kokeeseen koko illan.</x>
+               <xt>Hun pugget gloser til prøven hele kvelden.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">sietää</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">tåle</t><!-- oc -->
+            <xg>
+               <x>En siedä kovaa melua.</x>
+               <xt>Jeg tåler ikke sterk støy.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">huitaista</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om et raskt slag</re>
+            <t pos="V">slå til</t><!-- oc -->
+            <xg>
+               <x>Hän huitaisi hyökkääjää kepillä.</x>
+               <xt>Han slo til angriperen med en kjepp.</xt>
+            </xg>
+         </tg>
+      </mg>
+      <mg>
+         <tg xml:lang="nob">
+            <re>om en sveipende bevegelse</re>
+            <t pos="V">sveipe</t><!-- oc -->
+            <xg>
+               <x>Hän huitaisi kättään ilmassa.</x>
+               <xt>Hun sveipet hånden gjennom lufta.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">riemastua</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">bli henrykt</t><!-- oc -->
+            <t pos="V">bli begeistret</t><!-- oc -->
+            <xg>
+               <x>Lapset riemastuivat uutisesta.</x>
+               <xt>Barna ble begeistret over nyheten.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">lannistua</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">miste motet</t><!-- oc -->
+            <t pos="V">bli motløs</t><!-- oc -->
+            <xg>
+               <x>Hän ei lannistunut vastoinkäymisistä.</x>
+               <xt>Hun mistet ikke motet på grunn av motgangen.</xt>
+            </xg>
+         </tg>
+      </mg>
+   </e>
+   <e>
+      <lg>
+         <l pos="V">rentoutua</l>
+      </lg>
+      <mg>
+         <tg xml:lang="nob">
+            <t pos="V">slappe av</t><!-- oc -->
+            <xg>
+               <x>Pitkän päivän jälkeen haluan rentoutua.</x>
+               <xt>Etter en lang dag vil jeg slappe av.</xt>
+            </xg>
          </tg>
       </mg>
    </e>

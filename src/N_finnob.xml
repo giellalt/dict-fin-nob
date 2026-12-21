@@ -134116,7 +134116,7 @@ For the full license text, see the link above.</lic>
 
     <mg>
       <tg xml:lang="nob">
-        <re>historisk</re>
+        <re xml:lang="fin">historiallinen</re>
 
         <t pos="N">handelssted</t>
       </tg>
@@ -134166,7 +134166,7 @@ For the full license text, see the link above.</lic>
 
     <mg>
       <tg xml:lang="nob">
-        <re>religiøs</re>
+        <re xml:lang="fin">uskonnollinen</re>
 
         <t pos="N">jordisk</t>
       </tg>
@@ -134180,7 +134180,7 @@ For the full license text, see the link above.</lic>
 
     <mg>
       <tg xml:lang="nob">
-        <re>historisk</re>
+        <re xml:lang="fin">historiallinen</re>
 
         <t pos="N">stattholder</t>
       </tg>

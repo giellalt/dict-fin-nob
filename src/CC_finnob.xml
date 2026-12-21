@@ -133,7 +133,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="nob">
-            <re>i spørsmål</re>
+             <re xml:lang="fin">kysymyksissä</re>
             <t pos="CC">eller</t>
          </tg>
       </mg>
@@ -144,7 +144,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="nob">
-            <re>i spørsmål</re>
+             <re xml:lang="fin">kysymyksissä</re>
             <t pos="CC">enten</t>
       <xg>
         <x>Huomenna syödään joko lihaa tai kalaa.</x>
@@ -159,7 +159,7 @@ For the full license text, see the link above.</lic>
       </lg>
       <mg>
          <tg xml:lang="nob">
-            <re>i spørsmål</re>
+             <re xml:lang="fin">kysymyksissä</re>
             <t pos="CC">både</t>
             <xg>
                <x>Hän soittaa sekä huilua ja kitaraa.</x>

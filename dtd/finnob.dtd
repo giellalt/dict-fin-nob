@@ -10,11 +10,9 @@
 <!ELEMENT ref (#PCDATA|a|i)*>
 <!ELEMENT sourcenote (#PCDATA|a|i)*>
 <!ELEMENT a (#PCDATA)>
-<!ELEMENT i (#PCDATA)>
 
 
 <!ELEMENT e ( lg, mg+ ) >
-<!ATTLIST e reverse NMTOKEN #IMPLIED >
 <!ATTLIST e src CDATA #IMPLIED >
 
 <!ELEMENT lg ( l ) >
